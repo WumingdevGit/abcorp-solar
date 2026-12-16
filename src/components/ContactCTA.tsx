@@ -125,10 +125,10 @@ export default function ContactCTA() {
             </a>
             <span className="hidden sm:block">|</span>
             <a
-              href="mailto:ayomideabraham83@gmail.com"
+              href="mailto:abcorpsolarenergy@gmail.com"
               className="hover:text-white/80 transition-colors"
             >
-              ✉️ ayomideabraham83@gmail.com
+              ✉️ abcorpsolarenergy@gmail.com
             </a>
             <span className="hidden sm:block">|</span>
             <a

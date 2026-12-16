@@ -146,7 +146,7 @@ export default function Footer() {
               </a>
 
               <a
-                href="mailto:ayomideabraham83@gmail.com"
+                href="mailto:abcorpsolarenergy@gmail.com"
                 className="flex items-start gap-3 body-sm transition-colors group"
                 style={{ color: "rgba(255,255,255,0.55)" }}
               >
@@ -161,7 +161,7 @@ export default function Footer() {
                     Email
                   </p>
                   <p className="group-hover:text-white transition-colors break-all">
-                    ayomideabraham83@gmail.com
+                    abcorpsolarenergy@gmail.com
                   </p>
                 </div>
               </a>
@@ -184,7 +184,7 @@ export default function Footer() {
                     WhatsApp
                   </p>
                   <p className="group-hover:text-white transition-colors">
-                    +234 708 115 4588
+                    +234 708 114 5588
                   </p>
                 </div>
               </a>

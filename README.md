@@ -69,8 +69,8 @@ The website follows a multi-page architecture, ensuring that each major area of 
 | Channel | Details |
 |---|---|
 | Phone | 07081145588 |
-| Email | ayomideabraham83@gmail.com |
-| WhatsApp | [+234 708 115 4588](https://wa.me/2347081154588) |
+| Email | [abcorpsolarenergy@gmail.com](mailto:abcorpsolarenergy@gmail.com) |
+| WhatsApp | [+234 708 114 5588](https://wa.me/2347081145588) |
 
 ## Getting Started
 

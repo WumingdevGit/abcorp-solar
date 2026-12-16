@@ -53,7 +53,7 @@ export default function ContactPage() {
                 {/* Contact cards */}
                 <div className="space-y-4 mb-8">
                   <a
-                    href="https://wa.me/2347081154588"
+                    href={buildWhatsAppUrl(WHATSAPP_MESSAGES.general)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-4 p-5 rounded-2xl transition-all hover:shadow-md group"
@@ -67,7 +67,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="font-bold text-sm mb-0.5" style={{ color: "#0B1F3E" }}>WhatsApp</p>
-                      <p className="text-sm" style={{ color: "#1E7B34" }}>+234 708 115 4588</p>
+                      <p className="text-sm" style={{ color: "#1E7B34" }}>+234 708 114 5588</p>
                       <p className="text-xs mt-0.5" style={{ color: "#94A3B8" }}>Preferred — fastest response</p>
                     </div>
                   </a>
@@ -90,7 +90,7 @@ export default function ContactPage() {
                   </a>
 
                   <a
-                    href="mailto:ayomideabraham83@gmail.com"
+                    href="mailto:abcorpsolarenergy@gmail.com"
                     className="flex items-center gap-4 p-5 rounded-2xl transition-all hover:shadow-md"
                     style={{ background: "#FEFCE8", border: "1px solid rgba(245,197,24,0.25)" }}
                   >
@@ -103,7 +103,7 @@ export default function ContactPage() {
                     <div>
                       <p className="font-bold text-sm mb-0.5" style={{ color: "#0B1F3E" }}>Email</p>
                       <p className="text-sm break-all" style={{ color: "#0B1F3E" }}>
-                        ayomideabraham83@gmail.com
+                        abcorpsolarenergy@gmail.com
                       </p>
                     </div>
                   </a>

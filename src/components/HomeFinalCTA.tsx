@@ -109,10 +109,10 @@ export default function HomeFinalCTA() {
             </a>
             <span>·</span>
             <a
-              href="mailto:ayomideabraham83@gmail.com"
+              href="mailto:abcorpsolarenergy@gmail.com"
               className="hover:text-white/70 transition-colors"
             >
-              ✉️ ayomideabraham83@gmail.com
+              ✉️ abcorpsolarenergy@gmail.com
             </a>
             <span>·</span>
             <a

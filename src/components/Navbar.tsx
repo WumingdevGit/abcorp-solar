@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, MessageCircle, Phone } from "lucide-react";
 import AbcorpLogo from "./AbcorpLogo";
@@ -18,6 +18,8 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
+  const menuBackdropRef = useRef<HTMLDivElement>(null);
+  const menuPanelRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -30,13 +32,25 @@ export default function Navbar() {
     window.scrollTo(0, 0);
   }, [location.pathname]);
 
+  useEffect(() => {
+    if (menuBackdropRef.current) {
+      menuBackdropRef.current.style.pointerEvents = menuOpen ? "auto" : "none";
+    }
+
+    if (menuPanelRef.current) {
+      menuPanelRef.current.style.pointerEvents = menuOpen ? "auto" : "none";
+      menuPanelRef.current.setAttribute("aria-hidden", String(!menuOpen));
+      menuPanelRef.current.inert = !menuOpen;
+    }
+  }, [menuOpen]);
+
   const isHome = location.pathname === "/";
   const isActive = (href: string) => location.pathname === href;
 
   return (
     <>
       <motion.nav
-        className="fixed top-0 left-0 right-0 z-[200]"
+        className="fixed top-0 left-0 right-0 z-[330]"
         style={{
           background: scrolled || !isHome
             ? "rgba(11,31,62,0.98)"
@@ -128,6 +142,8 @@ export default function Navbar() {
                   background: menuOpen ? "rgba(255,255,255,0.12)" : "transparent",
                 }}
                 aria-label="Toggle navigation menu"
+                aria-expanded={menuOpen}
+                aria-controls="mobile-navigation-menu"
               >
                 <AnimatePresence mode="wait">
                   {menuOpen ? (
@@ -159,23 +175,37 @@ export default function Navbar() {
       </motion.nav>
 
       {/* Mobile Menu Overlay */}
-      <AnimatePresence>
-        {menuOpen && (
-          <>
-            {/* Backdrop */}
+      <>
+        <AnimatePresence>
+          {menuOpen && (
             <motion.div
-              className="fixed inset-0 z-[190] lg:hidden"
-              style={{ background: "rgba(0,0,0,0.6)", backdropFilter: "blur(4px)" }}
+              key="mobile-menu-backdrop"
+              ref={menuBackdropRef}
+              className="fixed inset-0 z-[310] lg:hidden"
+              style={{
+                background: "rgba(0,0,0,0.6)",
+                backdropFilter: "blur(4px)",
+              }}
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setMenuOpen(false)}
             />
+          )}
+        </AnimatePresence>
 
-            {/* Panel */}
+        <AnimatePresence>
+          {menuOpen && (
             <motion.div
-              className="fixed top-0 right-0 bottom-0 z-[195] w-80 max-w-[88vw] lg:hidden flex flex-col"
-              style={{ background: "#0B1F3E" }}
+              key="mobile-navigation-menu"
+              ref={menuPanelRef}
+              id="mobile-navigation-menu"
+              className="fixed right-0 bottom-0 z-[320] w-80 max-w-[88vw] lg:hidden flex flex-col"
+              style={{
+                top: "clamp(64px, 6vw, 80px)",
+                background: "#0B1F3E",
+              }}
+              aria-hidden={!menuOpen}
               initial={{ x: "100%" }}
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
@@ -191,6 +221,7 @@ export default function Navbar() {
                   onClick={() => setMenuOpen(false)}
                   className="p-2 rounded-xl"
                   style={{ color: "rgba(255,255,255,0.6)", background: "rgba(255,255,255,0.08)" }}
+                  aria-label="Close navigation menu"
                 >
                   <X size={18} />
                 </button>
@@ -207,6 +238,7 @@ export default function Navbar() {
                   >
                     <Link
                       to={link.href}
+                      onClick={() => setMenuOpen(false)}
                       className="flex items-center justify-between px-4 py-3.5 rounded-xl font-semibold text-sm transition-all"
                       style={{
                         color: isActive(link.href) ? "#F5C518" : "rgba(255,255,255,0.75)",
@@ -248,9 +280,9 @@ export default function Navbar() {
                 </a>
               </div>
             </motion.div>
-          </>
-        )}
-      </AnimatePresence>
+          )}
+        </AnimatePresence>
+      </>
     </>
   );
 }

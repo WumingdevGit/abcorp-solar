@@ -1,4 +1,4 @@
-export const WA_NUMBER = "2347081154588";
+export const WA_NUMBER = "2347081145588";
 export const WA_BASE = `https://wa.me/${WA_NUMBER}`;
 
 export const WHATSAPP_MESSAGES = {

@@ -167,7 +167,7 @@ export default function Services() {
               solution for your home or business.
             </p>
             <motion.a
-              href="https://wa.me/2347081154588?text=Hello%20ABCORP%20Nigeria%20Ltd.%20I%20would%20like%20a%20free%20consultation%20to%20discuss%20my%20solar%20energy%20needs."
+              href={buildWhatsAppUrl("Hello ABCORP Nigeria Ltd. I would like a free consultation to discuss my solar energy needs.")}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 px-6 py-3 rounded-full font-bold text-sm"
