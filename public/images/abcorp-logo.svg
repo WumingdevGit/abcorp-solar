@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100" fill="none">
+  <!-- Sun rays -->
+  <circle cx="38" cy="28" r="10" fill="#F5C518" opacity="0.9"/>
+  <line x1="38" y1="12" x2="38" y2="6" stroke="#F5C518" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="38" y1="44" x2="38" y2="50" stroke="#F5C518" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="22" y1="28" x2="16" y2="28" stroke="#F5C518" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="54" y1="28" x2="60" y2="28" stroke="#F5C518" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="27" y1="17" x2="23" y2="13" stroke="#F5C518" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="49" y1="39" x2="53" y2="43" stroke="#F5C518" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="49" y1="17" x2="53" y2="13" stroke="#F5C518" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="27" y1="39" x2="23" y2="43" stroke="#F5C518" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- A shape (deep navy blue) -->
+  <polygon points="38,32 18,72 58,72" fill="#0A1F44" stroke="#0A1F44" stroke-linejoin="round"/>
+  <polygon points="38,42 24,72 52,72" fill="white"/>
+  <rect x="26" y="60" width="24" height="5" fill="#0A1F44" rx="1"/>
+
+  <!-- Green swoosh -->
+  <path d="M14 75 Q38 55 62 65" stroke="#2E7D32" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- Company Name -->
+  <text x="72" y="45" font-family="Arial Black, sans-serif" font-weight="900" font-size="26" fill="#0A1F44" letter-spacing="1">ABCORP</text>
+  <text x="72" y="68" font-family="Arial Black, sans-serif" font-weight="900" font-size="20" fill="#2E7D32" letter-spacing="1">NIGERIA LTD</text>
+  <text x="72" y="84" font-family="Arial, sans-serif" font-style="italic" font-size="10" fill="#0A1F44" opacity="0.8">...Powering a Brighter Nigeria</text>
+</svg>
